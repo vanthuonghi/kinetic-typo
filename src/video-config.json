@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Bánh flan ngon thật, nhưng ăn miếng thứ ba là đã thấy ngán?",
-      "highlight": "ngán",
+      "text": "Món quà khiến người ta nhớ mãi thường không phải món đắt nhất.",
+      "highlight": "nhớ mãi",
       "kind": "hook"
     },
     {
-      "text": "Nhiều khách nói vậy với tiệm, nên tiệm thử mang trà ô long vào flan.",
-      "highlight": "trà ô long",
+      "text": "Điều đầu tiên cần biết không phải giá tiền, mà là người nhận thích gì.",
+      "highlight": "người nhận thích gì",
       "kind": "body"
     },
     {
-      "text": "Trà ủ vừa tay cho vị thơm thanh, hậu ngọt dịu, không gắt như cà phê.",
-      "highlight": "hậu ngọt dịu",
+      "text": "Người mê trà sẽ vui với hộp bánh thanh nhẹ hơn là món ngọt gắt.",
+      "highlight": "thanh nhẹ",
       "kind": "body"
     },
     {
-      "text": "Có vị trà đỡ lại, tiệm giảm được đường mà bánh vẫn béo, vẫn thơm.",
-      "highlight": "giảm được đường",
+      "text": "Người đang kiêng đường thì set rau câu ít ngọt lại là món quà tinh tế.",
+      "highlight": "ít ngọt",
       "kind": "body"
     },
     {
-      "text": "Trứng sữa lọc qua rây hai lần, đổ nhẹ tay để mặt bánh phẳng, không rỗ.",
-      "highlight": "lọc qua rây hai lần",
+      "text": "Chỉ cần nhớ một sở thích nhỏ, món quà đã khác hẳn về ý nghĩa.",
+      "highlight": "sở thích nhỏ",
       "kind": "body"
     },
     {
-      "text": "Khách quen vị cũ vẫn có flan caramel; ai ngán ngọt thì đổi sang vị trà.",
-      "highlight": "flan caramel",
+      "text": "Sai một chữ trong tên trên thiệp là mất cả thiện cảm của món quà.",
+      "highlight": "tên trên thiệp",
       "kind": "body"
     },
     {
-      "text": "Bánh để ngăn mát vài giờ rồi mới bán, nên miếng flan mát, mịn, thơm trà.",
-      "highlight": "mát, mịn",
+      "text": "Một câu viết tay kèm theo khiến người nhận thấy được quan tâm trọn vẹn.",
+      "highlight": "câu viết tay",
       "kind": "body"
     },
     {
-      "text": "Muốn thử một hũ flan trà ô long, nhắn Tiệm nhà tiểu tiểu là có ngay.",
+      "text": "Tiệm nhà tiểu tiểu nhận set quà theo sở thích của từng người nhận.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
