@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Món quà khiến người ta nhớ mãi thường không phải món đắt nhất.",
-      "highlight": "nhớ mãi",
+      "text": "Mỗi sáng tôi bóc đúng 100 quả trứng cho mẻ flan. Nghe nhàm chán, nhưng...",
+      "highlight": "100 quả trứng",
       "kind": "hook"
     },
     {
-      "text": "Điều đầu tiên cần biết không phải giá tiền, mà là người nhận thích gì.",
-      "highlight": "người nhận thích gì",
+      "text": "Bóc trứng không khó. Khó là làm đủ 100 quả, ngày này qua ngày khác, không bỏ sáng nào.",
+      "highlight": "không bỏ sáng nào",
       "kind": "body"
     },
     {
-      "text": "Người mê trà sẽ vui với hộp bánh thanh nhẹ hơn là món ngọt gắt.",
-      "highlight": "thanh nhẹ",
+      "text": "Trứng gà ta phải đánh nhẹ tay. Mạnh quá là flan nổi bọt, rỗ mặt ngay.",
+      "highlight": "đánh nhẹ tay",
       "kind": "body"
     },
     {
-      "text": "Người đang kiêng đường thì set rau câu ít ngọt lại là món quà tinh tế.",
-      "highlight": "ít ngọt",
+      "text": "Lọc qua rây hai lần, vớt sạch bọt li ti. Chỉ vậy mà flan mịn như lụa.",
+      "highlight": "mịn như lụa",
       "kind": "body"
     },
     {
-      "text": "Chỉ cần nhớ một sở thích nhỏ, món quà đã khác hẳn về ý nghĩa.",
-      "highlight": "sở thích nhỏ",
+      "text": "Nhiều người hỏi bí quyết. Bí quyết thật là chịu làm lại việc nhàm mỗi ngày.",
+      "highlight": "chịu làm lại",
       "kind": "body"
     },
     {
-      "text": "Sai một chữ trong tên trên thiệp là mất cả thiện cảm của món quà.",
-      "highlight": "tên trên thiệp",
+      "text": "Có hôm mệt, chỉ muốn làm cho xong. Nhưng nghĩ tới khách đang chờ, tôi bóc tiếp.",
+      "highlight": "khách đang chờ",
       "kind": "body"
     },
     {
-      "text": "Một câu viết tay kèm theo khiến người nhận thấy được quan tâm trọn vẹn.",
-      "highlight": "câu viết tay",
+      "text": "Chất lượng ổn định không đến từ một ngày giỏi, mà từ một nghìn ngày làm đều.",
+      "highlight": "một nghìn ngày làm đều",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu nhận set quà theo sở thích của từng người nhận.",
+      "text": "Tiệm nhà tiểu tiểu làm flan từng mẻ nhỏ, thủ công. Ai thèm thì nhắn em nha.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
