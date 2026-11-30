@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Clip đầu tiên tôi quay bán bánh: tay run, nói vấp, quên cả giá.",
-      "highlight": "tay run, nói vấp",
+      "text": "Cuối năm, chốt đơn quà doanh nghiệp: thiếu 1 mục là lệch cả trăm phần quà.",
+      "highlight": "lệch cả trăm phần quà",
       "kind": "hook"
     },
     {
-      "text": "Quay tới 12 lần mới dám đăng, vì cứ thấy mặt mình là muốn xoá.",
-      "highlight": "muốn xoá",
+      "text": "Mục 1: danh sách người nhận — tên, phòng ban, số lượng. Sai một tên là in lại.",
+      "highlight": "danh sách người nhận",
       "kind": "body"
     },
     {
-      "text": "Nhưng hôm đó có khách hỏi mua ngay, không phải vì clip đẹp.",
-      "highlight": "không phải vì clip đẹp",
+      "text": "Mục 2: chốt mẫu trước khi sản xuất. Duyệt 1 hộp mẫu rẻ hơn in lại 500 hộp.",
+      "highlight": "chốt mẫu trước khi sản xuất",
       "kind": "body"
     },
     {
-      "text": "Họ thấy người thật đang làm bánh, nên tin bánh thật.",
-      "highlight": "tin bánh thật",
+      "text": "Mục 3: xin file logo gốc (AI/PDF, nền trong). Gửi ảnh chụp là mờ, phải làm lại.",
+      "highlight": "file logo gốc",
       "kind": "body"
     },
     {
-      "text": "Sau này tôi đặt điện thoại lên hộp sữa, quay lúc đang làm bánh.",
-      "highlight": "hộp sữa",
+      "text": "Mục 4: địa chỉ giao từng điểm, người nhận, giờ nhận. Giao 1 điểm khác hẳn 8 điểm.",
+      "highlight": "địa chỉ giao từng điểm",
       "kind": "body"
     },
     {
-      "text": "Ánh sáng chỉ cần cửa sổ buổi sáng, không cần đèn xịn.",
-      "highlight": "cửa sổ buổi sáng",
+      "text": "Mục 5: chốt mốc thời gian. Đặt muộn 3 ngày là hết chỗ lịch cuối năm.",
+      "highlight": "mốc thời gian",
       "kind": "body"
     },
     {
-      "text": "Vừa làm vừa sửa mỗi ngày, clip sau thật hơn clip trước.",
-      "highlight": "Vừa làm vừa sửa",
+      "text": "Mục 6: một người duyệt cuối cùng. Ba người sửa ba kiểu là loạn cả đơn.",
+      "highlight": "một người duyệt cuối cùng",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu — cứ quay thật, khách sẽ nhớ bạn lâu.",
+      "text": "Tiệm nhà tiểu tiểu nhận set quà doanh nghiệp: bánh handmade, thiệp viết tay.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
