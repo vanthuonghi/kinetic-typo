@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Mỗi sáng tôi bóc đúng 100 quả trứng cho mẻ flan. Nghe nhàm chán, nhưng...",
-      "highlight": "100 quả trứng",
+      "text": "Clip đầu tiên tôi quay bán bánh: tay run, nói vấp, quên cả giá.",
+      "highlight": "tay run, nói vấp",
       "kind": "hook"
     },
     {
-      "text": "Bóc trứng không khó. Khó là làm đủ 100 quả, ngày này qua ngày khác, không bỏ sáng nào.",
-      "highlight": "không bỏ sáng nào",
+      "text": "Quay tới 12 lần mới dám đăng, vì cứ thấy mặt mình là muốn xoá.",
+      "highlight": "muốn xoá",
       "kind": "body"
     },
     {
-      "text": "Trứng gà ta phải đánh nhẹ tay. Mạnh quá là flan nổi bọt, rỗ mặt ngay.",
-      "highlight": "đánh nhẹ tay",
+      "text": "Nhưng hôm đó có khách hỏi mua ngay, không phải vì clip đẹp.",
+      "highlight": "không phải vì clip đẹp",
       "kind": "body"
     },
     {
-      "text": "Lọc qua rây hai lần, vớt sạch bọt li ti. Chỉ vậy mà flan mịn như lụa.",
-      "highlight": "mịn như lụa",
+      "text": "Họ thấy người thật đang làm bánh, nên tin bánh thật.",
+      "highlight": "tin bánh thật",
       "kind": "body"
     },
     {
-      "text": "Nhiều người hỏi bí quyết. Bí quyết thật là chịu làm lại việc nhàm mỗi ngày.",
-      "highlight": "chịu làm lại",
+      "text": "Sau này tôi đặt điện thoại lên hộp sữa, quay lúc đang làm bánh.",
+      "highlight": "hộp sữa",
       "kind": "body"
     },
     {
-      "text": "Có hôm mệt, chỉ muốn làm cho xong. Nhưng nghĩ tới khách đang chờ, tôi bóc tiếp.",
-      "highlight": "khách đang chờ",
+      "text": "Ánh sáng chỉ cần cửa sổ buổi sáng, không cần đèn xịn.",
+      "highlight": "cửa sổ buổi sáng",
       "kind": "body"
     },
     {
-      "text": "Chất lượng ổn định không đến từ một ngày giỏi, mà từ một nghìn ngày làm đều.",
-      "highlight": "một nghìn ngày làm đều",
+      "text": "Vừa làm vừa sửa mỗi ngày, clip sau thật hơn clip trước.",
+      "highlight": "Vừa làm vừa sửa",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu làm flan từng mẻ nhỏ, thủ công. Ai thèm thì nhắn em nha.",
+      "text": "Tiệm nhà tiểu tiểu — cứ quay thật, khách sẽ nhớ bạn lâu.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
