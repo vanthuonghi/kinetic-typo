@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Cuối năm, chốt đơn quà doanh nghiệp: thiếu 1 mục là lệch cả trăm phần quà.",
-      "highlight": "lệch cả trăm phần quà",
+      "text": "Tết này biếu ông bà gì để không bị cất tủ rồi bỏ đi?",
+      "highlight": "biếu ông bà gì",
       "kind": "hook"
     },
     {
-      "text": "Mục 1: danh sách người nhận — tên, phòng ban, số lượng. Sai một tên là in lại.",
-      "highlight": "danh sách người nhận",
+      "text": "Người lớn tuổi ngại nhất món quà đẹp mã mà răng giả không cắn nổi.",
+      "highlight": "răng giả không cắn nổi",
       "kind": "body"
     },
     {
-      "text": "Mục 2: chốt mẫu trước khi sản xuất. Duyệt 1 hộp mẫu rẻ hơn in lại 500 hộp.",
-      "highlight": "chốt mẫu trước khi sản xuất",
+      "text": "Mứt cứng, hạt khô, bánh quy giòn: càng sang càng khó ăn với người 70.",
+      "highlight": "khó ăn",
       "kind": "body"
     },
     {
-      "text": "Mục 3: xin file logo gốc (AI/PDF, nền trong). Gửi ảnh chụp là mờ, phải làm lại.",
-      "highlight": "file logo gốc",
+      "text": "Ông bà cần món mềm, ngọt vừa, tan trong miệng, ăn xong không nặng bụng.",
+      "highlight": "mềm, ngọt vừa",
       "kind": "body"
     },
     {
-      "text": "Mục 4: địa chỉ giao từng điểm, người nhận, giờ nhận. Giao 1 điểm khác hẳn 8 điểm.",
-      "highlight": "địa chỉ giao từng điểm",
+      "text": "Bánh flan mềm mịn, ngọt dịu, cắt miếng nhỏ là ông bà ăn hết trong 2 phút.",
+      "highlight": "Bánh flan mềm mịn",
       "kind": "body"
     },
     {
-      "text": "Mục 5: chốt mốc thời gian. Đặt muộn 3 ngày là hết chỗ lịch cuối năm.",
-      "highlight": "mốc thời gian",
+      "text": "Rau câu mềm và chè ít đường cũng rất hợp, để ngăn mát ăn trong 2-3 ngày.",
+      "highlight": "Rau câu mềm",
       "kind": "body"
     },
     {
-      "text": "Mục 6: một người duyệt cuối cùng. Ba người sửa ba kiểu là loạn cả đơn.",
-      "highlight": "một người duyệt cuối cùng",
+      "text": "Hộp nhỏ, cắt sẵn, kèm thiệp viết tay: ông bà nhớ tên mình là quý nhất.",
+      "highlight": "thiệp viết tay",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu nhận set quà doanh nghiệp: bánh handmade, thiệp viết tay.",
+      "text": "Tiệm nhà tiểu tiểu nhận set quà Tết mềm cho ông bà, nhắn tiệm tư vấn nhé.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
