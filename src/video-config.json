@@ -1,0 +1,61 @@
+{
+  "theme": {
+    "id": "warm-orange",
+    "bg": [
+      "#1a0000",
+      "#2d1b00",
+      "#1a0f00"
+    ],
+    "text": "#ffcc80",
+    "accent": "#ff9800",
+    "muted": "#ffffff"
+  },
+  "effect": "word-rise",
+  "brand": "Tiệm nhà tiểu tiểu",
+  "voice": "vi-VN-NamMinhNeural",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "text": "Trời nắng 40 độ, có gì mát hơn một ly chè tuyết yến?",
+      "highlight": "chè tuyết yến",
+      "kind": "hook"
+    },
+    {
+      "text": "Tuyết yến là nhựa từ lõi cây Gum, người xưa gọi là tổ yến thực vật.",
+      "highlight": "tổ yến thực vật",
+      "kind": "body"
+    },
+    {
+      "text": "Ngâm nước 12 tiếng cho nở trắng trong, rồi mới nấu — đừng bỏ bước này.",
+      "highlight": "nước 12 tiếng",
+      "kind": "body"
+    },
+    {
+      "text": "Trong tuyết yến có collagen và axit hyaluronic giúp da căng ẩm mịn hơn.",
+      "highlight": "collagen",
+      "kind": "body"
+    },
+    {
+      "text": "Nấu cùng táo đỏ, kỷ tử, nhựa đào thành chè dưỡng nhan thanh nhiệt.",
+      "highlight": "táo đỏ, kỷ tử",
+      "kind": "body"
+    },
+    {
+      "text": "Mỗi ngày chỉ nên ăn 3-5g tuyết yến khô — ngon nhưng đừng lạm dụng.",
+      "highlight": "3-5g",
+      "kind": "body"
+    },
+    {
+      "text": "Ăn lạnh ngày nóng thì mát, ăn ấm buổi tối lại dễ ngủ hơn.",
+      "highlight": "Ăn lạnh",
+      "kind": "body"
+    },
+    {
+      "text": "Tiệm nhà tiểu tiểu nấu chè tuyết yến mỗi sáng — nhắn tin đặt nhé!",
+      "highlight": "Tiệm nhà tiểu tiểu",
+      "kind": "cta"
+    }
+  ],
+  "totalMs": 40000
+}
