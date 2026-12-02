@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Flan nồng mùi trứng, đôi khi không phải lỗi công thức.",
-      "highlight": "nồng mùi trứng",
+      "text": "Đêm cuối năm, khâu dọn dẹp mới là thứ khiến bạn mệt nhất.",
+      "highlight": "dọn dẹp",
       "kind": "hook"
     },
     {
-      "text": "Trứng để lâu, túi khí trong vỏ to dần, lòng đỏ loãng và mùi tanh tích lại.",
-      "highlight": "túi khí",
+      "text": "Tiệc nhỏ đêm 1/1 thường đứng, khách đi lại và nói chuyện là chính.",
+      "highlight": "Tiệc nhỏ đêm 1/1",
       "kind": "body"
     },
     {
-      "text": "Thử nhanh: thả trứng vào chén nước lạnh, xem nó chìm hay nổi.",
-      "highlight": "chén nước lạnh",
+      "text": "Nên chọn món ngọt ăn bằng thìa, đựng ly nhỏ: gọn tay, không rơi vụn.",
+      "highlight": "ăn bằng thìa",
       "kind": "body"
     },
     {
-      "text": "Chìm nằm ngang đáy là trứng rất tươi, làm flan thơm béo nhất.",
-      "highlight": "nằm ngang",
+      "text": "Flan và rau câu để lạnh, bưng nguyên khay ra là khách tự lấy được.",
+      "highlight": "tự lấy được",
       "kind": "body"
     },
     {
-      "text": "Dựng đứng là trứng hơi cũ; nổi hẳn lên mặt nước thì bỏ, đừng tiếc.",
-      "highlight": "nổi hẳn lên",
+      "text": "Tránh bánh kem nhiều tầng: khó chia đều, lại phải rửa dao đĩa sau.",
+      "highlight": "Tránh bánh kem nhiều tầng",
       "kind": "body"
     },
     {
-      "text": "Lắc nhẹ sát tai: trứng tươi gần như im, trứng cũ nghe róc rách.",
-      "highlight": "róc rách",
+      "text": "Chuẩn bị hai khay: một ngọt dịu cho người lớn, một chua mát cho bé.",
+      "highlight": "hai khay",
       "kind": "body"
     },
     {
-      "text": "Mẹo của tiệm: chọn trứng mới, dùng trong 7 ngày để flan sạch mùi.",
-      "highlight": "7 ngày",
+      "text": "Tính mỗi khách hai phần nhỏ, vì đêm tiệc ai cũng ăn thêm một lần.",
+      "highlight": "hai phần nhỏ",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu — flan làm mới mỗi ngày, chọn trứng kỹ từng khay.",
+      "text": "Tiệm nhà tiểu tiểu nhận set ngọt gọn cho tiệc cuối năm, đặt trước 2 ngày.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
