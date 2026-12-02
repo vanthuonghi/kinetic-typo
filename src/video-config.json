@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Tết này biếu ông bà gì để không bị cất tủ rồi bỏ đi?",
-      "highlight": "biếu ông bà gì",
+      "text": "Flan nồng mùi trứng, đôi khi không phải lỗi công thức.",
+      "highlight": "nồng mùi trứng",
       "kind": "hook"
     },
     {
-      "text": "Người lớn tuổi ngại nhất món quà đẹp mã mà răng giả không cắn nổi.",
-      "highlight": "răng giả không cắn nổi",
+      "text": "Trứng để lâu, túi khí trong vỏ to dần, lòng đỏ loãng và mùi tanh tích lại.",
+      "highlight": "túi khí",
       "kind": "body"
     },
     {
-      "text": "Mứt cứng, hạt khô, bánh quy giòn: càng sang càng khó ăn với người 70.",
-      "highlight": "khó ăn",
+      "text": "Thử nhanh: thả trứng vào chén nước lạnh, xem nó chìm hay nổi.",
+      "highlight": "chén nước lạnh",
       "kind": "body"
     },
     {
-      "text": "Ông bà cần món mềm, ngọt vừa, tan trong miệng, ăn xong không nặng bụng.",
-      "highlight": "mềm, ngọt vừa",
+      "text": "Chìm nằm ngang đáy là trứng rất tươi, làm flan thơm béo nhất.",
+      "highlight": "nằm ngang",
       "kind": "body"
     },
     {
-      "text": "Bánh flan mềm mịn, ngọt dịu, cắt miếng nhỏ là ông bà ăn hết trong 2 phút.",
-      "highlight": "Bánh flan mềm mịn",
+      "text": "Dựng đứng là trứng hơi cũ; nổi hẳn lên mặt nước thì bỏ, đừng tiếc.",
+      "highlight": "nổi hẳn lên",
       "kind": "body"
     },
     {
-      "text": "Rau câu mềm và chè ít đường cũng rất hợp, để ngăn mát ăn trong 2-3 ngày.",
-      "highlight": "Rau câu mềm",
+      "text": "Lắc nhẹ sát tai: trứng tươi gần như im, trứng cũ nghe róc rách.",
+      "highlight": "róc rách",
       "kind": "body"
     },
     {
-      "text": "Hộp nhỏ, cắt sẵn, kèm thiệp viết tay: ông bà nhớ tên mình là quý nhất.",
-      "highlight": "thiệp viết tay",
+      "text": "Mẹo của tiệm: chọn trứng mới, dùng trong 7 ngày để flan sạch mùi.",
+      "highlight": "7 ngày",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu nhận set quà Tết mềm cho ông bà, nhắn tiệm tư vấn nhé.",
+      "text": "Tiệm nhà tiểu tiểu — flan làm mới mỗi ngày, chọn trứng kỹ từng khay.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
