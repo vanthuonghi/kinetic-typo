@@ -1,14 +1,14 @@
 {
   "theme": {
-    "id": "warm-orange",
+    "id": "gradient-purple",
     "bg": [
-      "#1a0000",
-      "#2d1b00",
-      "#1a0f00"
+      "#0f0c29",
+      "#1a1a3e",
+      "#24243e"
     ],
-    "text": "#ffcc80",
-    "accent": "#ff9800",
-    "muted": "#ffffff"
+    "text": "#ffffff",
+    "accent": "#ffd700",
+    "muted": "#e0e0e0"
   },
   "effect": "word-rise",
   "brand": "Tiệm nhà tiểu tiểu",
@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Đêm cuối năm, khâu dọn dẹp mới là thứ khiến bạn mệt nhất.",
-      "highlight": "dọn dẹp",
+      "text": "Vắt chanh vào rau câu xanh, nó đổi màu tím ngay trước mắt.",
+      "highlight": "đổi màu tím",
       "kind": "hook"
     },
     {
-      "text": "Tiệc nhỏ đêm 1/1 thường đứng, khách đi lại và nói chuyện là chính.",
-      "highlight": "Tiệc nhỏ đêm 1/1",
+      "text": "Không phải phép thuật, mà là anthocyanin có trong hoa đậu biếc.",
+      "highlight": "anthocyanin",
       "kind": "body"
     },
     {
-      "text": "Nên chọn món ngọt ăn bằng thìa, đựng ly nhỏ: gọn tay, không rơi vụn.",
-      "highlight": "ăn bằng thìa",
+      "text": "Gặp axit từ chanh, màu xanh chuyển dần sang tím hồng rất tự nhiên.",
+      "highlight": "axit từ chanh",
       "kind": "body"
     },
     {
-      "text": "Flan và rau câu để lạnh, bưng nguyên khay ra là khách tự lấy được.",
-      "highlight": "tự lấy được",
+      "text": "Màu xanh ấy lấy từ hoa đậu biếc, không pha phẩm màu công nghiệp.",
+      "highlight": "không pha phẩm màu",
       "kind": "body"
     },
     {
-      "text": "Tránh bánh kem nhiều tầng: khó chia đều, lại phải rửa dao đĩa sau.",
-      "highlight": "Tránh bánh kem nhiều tầng",
+      "text": "Miếng rau câu mềm mát, ngọt dịu, ăn một lần là nhớ vị.",
+      "highlight": "ngọt dịu",
       "kind": "body"
     },
     {
-      "text": "Chuẩn bị hai khay: một ngọt dịu cho người lớn, một chua mát cho bé.",
-      "highlight": "hai khay",
+      "text": "Mẹ pha sẵn, bé chỉ việc vắt chanh và xem màu chuyển.",
+      "highlight": "vắt chanh",
       "kind": "body"
     },
     {
-      "text": "Tính mỗi khách hai phần nhỏ, vì đêm tiệc ai cũng ăn thêm một lần.",
-      "highlight": "hai phần nhỏ",
+      "text": "Món này hợp sinh nhật, set quà, hay chiều nắng nóng.",
+      "highlight": "set quà",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu nhận set ngọt gọn cho tiệc cuối năm, đặt trước 2 ngày.",
+      "text": "Đặt set rau câu hoa đậu biếc ở Tiệm nhà tiểu tiểu nhé.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
