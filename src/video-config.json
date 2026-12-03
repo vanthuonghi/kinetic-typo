@@ -1,14 +1,14 @@
 {
   "theme": {
-    "id": "gradient-purple",
+    "id": "warm-orange",
     "bg": [
-      "#0f0c29",
-      "#1a1a3e",
-      "#24243e"
+      "#1a0000",
+      "#2d1b00",
+      "#1a0f00"
     ],
-    "text": "#ffffff",
-    "accent": "#ffd700",
-    "muted": "#e0e0e0"
+    "text": "#ffcc80",
+    "accent": "#ff9800",
+    "muted": "#ffffff"
   },
   "effect": "word-rise",
   "brand": "Tiệm nhà tiểu tiểu",
@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Vắt chanh vào rau câu xanh, nó đổi màu tím ngay trước mắt.",
-      "highlight": "đổi màu tím",
+      "text": "Tôi bật camera 20 phút mà chưa quay nổi một cảnh nào.",
+      "highlight": "20 phút",
       "kind": "hook"
     },
     {
-      "text": "Không phải phép thuật, mà là anthocyanin có trong hoa đậu biếc.",
-      "highlight": "anthocyanin",
+      "text": "Cứ bấm ghi là não trống trơn, lời tập thuộc tự nhiên bay sạch.",
+      "highlight": "não trống trơn",
       "kind": "body"
     },
     {
-      "text": "Gặp axit từ chanh, màu xanh chuyển dần sang tím hồng rất tự nhiên.",
-      "highlight": "axit từ chanh",
+      "text": "Hoá ra học thuộc từng chữ chính là thứ làm mình cứng đơ.",
+      "highlight": "học thuộc từng chữ",
       "kind": "body"
     },
     {
-      "text": "Màu xanh ấy lấy từ hoa đậu biếc, không pha phẩm màu công nghiệp.",
-      "highlight": "không pha phẩm màu",
+      "text": "Trước ống kính không ai gật đầu, nên não tưởng mình nói sai.",
+      "highlight": "không ai gật đầu",
       "kind": "body"
     },
     {
-      "text": "Miếng rau câu mềm mát, ngọt dịu, ăn một lần là nhớ vị.",
-      "highlight": "ngọt dịu",
+      "text": "Tôi đổi cách: chỉ ghi 3 gạch đầu dòng, còn lại nói như kể cho bạn.",
+      "highlight": "3 gạch đầu dòng",
       "kind": "body"
     },
     {
-      "text": "Mẹ pha sẵn, bé chỉ việc vắt chanh và xem màu chuyển.",
-      "highlight": "vắt chanh",
+      "text": "Nói vấp thì cười, nói lại, để nguyên trong clip, không xoá.",
+      "highlight": "để nguyên",
       "kind": "body"
     },
     {
-      "text": "Món này hợp sinh nhật, set quà, hay chiều nắng nóng.",
-      "highlight": "set quà",
+      "text": "Đoạn vụng về đó lại được thương nhất, vì nó thật.",
+      "highlight": "thương nhất",
       "kind": "body"
     },
     {
-      "text": "Đặt set rau câu hoa đậu biếc ở Tiệm nhà tiểu tiểu nhé.",
+      "text": "Tiệm nhà tiểu tiểu, bánh handmade làm thật từ những lần vụng về.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
