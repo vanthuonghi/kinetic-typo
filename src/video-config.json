@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Tôi bật camera 20 phút mà chưa quay nổi một cảnh nào.",
-      "highlight": "20 phút",
+      "text": "Giỏ quà ba tầng đẹp cỡ nào, xếp sai một tầng là tới tay khách lệch hết.",
+      "highlight": "xếp sai một tầng",
       "kind": "hook"
     },
     {
-      "text": "Cứ bấm ghi là não trống trơn, lời tập thuộc tự nhiên bay sạch.",
-      "highlight": "não trống trơn",
+      "text": "Nguyên tắc đầu tiên: món nặng nhất nằm dưới cùng, món nhẹ và mỏng lên trên.",
+      "highlight": "nặng nhất nằm dưới",
       "kind": "body"
     },
     {
-      "text": "Hoá ra học thuộc từng chữ chính là thứ làm mình cứng đơ.",
-      "highlight": "học thuộc từng chữ",
+      "text": "Mỗi tầng phải vừa khít lòng hộp, chèn giấy xốp kín bốn góc để không xô lệch.",
+      "highlight": "vừa khít lòng hộp",
       "kind": "body"
     },
     {
-      "text": "Trước ống kính không ai gật đầu, nên não tưởng mình nói sai.",
-      "highlight": "không ai gật đầu",
+      "text": "Chừa khoảng trống trên nắp là bánh nhảy suốt đường. Lắc nhẹ, nghe động là còn hở.",
+      "highlight": "nghe động là còn hở",
       "kind": "body"
     },
     {
-      "text": "Tôi đổi cách: chỉ ghi 3 gạch đầu dòng, còn lại nói như kể cho bạn.",
-      "highlight": "3 gạch đầu dòng",
+      "text": "Flan, kem chuối, chè để hộp riêng, kèm túi giữ lạnh, đừng xếp chung bánh khô.",
+      "highlight": "hộp riêng",
       "kind": "body"
     },
     {
-      "text": "Nói vấp thì cười, nói lại, để nguyên trong clip, không xoá.",
-      "highlight": "để nguyên",
+      "text": "Giữa hai tầng lót một lớp bìa cứng để hộp nhỏ không lún vào bánh bên dưới.",
+      "highlight": "lớp bìa cứng",
       "kind": "body"
     },
     {
-      "text": "Đoạn vụng về đó lại được thương nhất, vì nó thật.",
-      "highlight": "thương nhất",
+      "text": "Dán băng dính bốn cạnh đáy và nắp, chọn thùng carton lớn hơn hộp quà vài phân.",
+      "highlight": "băng dính bốn cạnh",
       "kind": "body"
     },
     {
-      "text": "Tiệm nhà tiểu tiểu, bánh handmade làm thật từ những lần vụng về.",
+      "text": "Set quà cuối năm xếp sẵn tại Tiệm nhà tiểu tiểu, giao xa vẫn chắc từng tầng.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
