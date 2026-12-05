@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Giỏ quà ba tầng đẹp cỡ nào, xếp sai một tầng là tới tay khách lệch hết.",
-      "highlight": "xếp sai một tầng",
+      "text": "Kem chuối ai cũng biết, nhưng kem bơ mới là món khiến khách quay lại lần hai.",
+      "highlight": "kem bơ",
       "kind": "hook"
     },
     {
-      "text": "Nguyên tắc đầu tiên: món nặng nhất nằm dưới cùng, món nhẹ và mỏng lên trên.",
-      "highlight": "nặng nhất nằm dưới",
+      "text": "Bơ sáp Đắk Lắk chín mềm, dầm với sữa đặc là đủ béo, không cần máy làm kem.",
+      "highlight": "không cần máy",
       "kind": "body"
     },
     {
-      "text": "Mỗi tầng phải vừa khít lòng hộp, chèn giấy xốp kín bốn góc để không xô lệch.",
-      "highlight": "vừa khít lòng hộp",
+      "text": "Chọn bơ vỏ xanh sẫm, cầm nặng tay, gai nở đều: chín cây mới thơm và dẻo.",
+      "highlight": "chín cây",
       "kind": "body"
     },
     {
-      "text": "Chừa khoảng trống trên nắp là bánh nhảy suốt đường. Lắc nhẹ, nghe động là còn hở.",
-      "highlight": "nghe động là còn hở",
+      "text": "Dầm bơ hơi sần mới đúng chất, xay nhuyễn quá là thành sinh tố, mất vị kem.",
+      "highlight": "hơi sần",
       "kind": "body"
     },
     {
-      "text": "Flan, kem chuối, chè để hộp riêng, kèm túi giữ lạnh, đừng xếp chung bánh khô.",
-      "highlight": "hộp riêng",
+      "text": "Một lớp bơ, một lớp kem dừa, rắc đậu phộng rang: ba lớp, ba vị bù nhau.",
+      "highlight": "ba lớp",
       "kind": "body"
     },
     {
-      "text": "Giữa hai tầng lót một lớp bìa cứng để hộp nhỏ không lún vào bánh bên dưới.",
-      "highlight": "lớp bìa cứng",
+      "text": "Ít tiệm bán quanh năm vì bơ chín theo mùa, giá lên xuống, làm sẵn rất dễ hỏng.",
+      "highlight": "theo mùa",
       "kind": "body"
     },
     {
-      "text": "Dán băng dính bốn cạnh đáy và nắp, chọn thùng carton lớn hơn hộp quà vài phân.",
-      "highlight": "băng dính bốn cạnh",
+      "text": "Mẹo lấy kem: cấp đông bốn tiếng, hạ ngăn mát mười phút, múc ra không dăm đá.",
+      "highlight": "không dăm đá",
       "kind": "body"
     },
     {
-      "text": "Set quà cuối năm xếp sẵn tại Tiệm nhà tiểu tiểu, giao xa vẫn chắc từng tầng.",
+      "text": "Cuối tuần Tiệm nhà tiểu tiểu làm kem bơ sáp, nhắn đặt trước để có phần đúng mùa.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
