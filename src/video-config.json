@@ -17,42 +17,42 @@
   "height": 1920,
   "scenes": [
     {
-      "text": "Kem chuối ai cũng biết, nhưng kem bơ mới là món khiến khách quay lại lần hai.",
-      "highlight": "kem bơ",
+      "text": "Mẻ bánh đầu tiên của tiệm không bán cho khách quen, mà đi đám cưới ở quê.",
+      "highlight": "đám cưới ở quê",
       "kind": "hook"
     },
     {
-      "text": "Bơ sáp Đắk Lắk chín mềm, dầm với sữa đặc là đủ béo, không cần máy làm kem.",
-      "highlight": "không cần máy",
+      "text": "Đơn 120 khách, bàn tráng miệng ba tầng, cung đường xa bốn mươi cây số.",
+      "highlight": "ba tầng",
       "kind": "body"
     },
     {
-      "text": "Chọn bơ vỏ xanh sẫm, cầm nặng tay, gai nở đều: chín cây mới thơm và dẻo.",
-      "highlight": "chín cây",
+      "text": "Đêm trước, cả tiệm ngồi xếp từng hộp: flan, kem chuối, rau câu, chè.",
+      "highlight": "từng hộp",
       "kind": "body"
     },
     {
-      "text": "Dầm bơ hơi sần mới đúng chất, xay nhuyễn quá là thành sinh tố, mất vị kem.",
-      "highlight": "hơi sần",
+      "text": "Flan để riêng khay cứng, kem chuối ủ đá trong thùng xốp hai lớp.",
+      "highlight": "thùng xốp hai lớp",
       "kind": "body"
     },
     {
-      "text": "Một lớp bơ, một lớp kem dừa, rắc đậu phộng rang: ba lớp, ba vị bù nhau.",
-      "highlight": "ba lớp",
+      "text": "Mỗi tầng chèn giấy sạch, buộc dây chéo, không một món nào xê dịch.",
+      "highlight": "buộc dây chéo",
       "kind": "body"
     },
     {
-      "text": "Ít tiệm bán quanh năm vì bơ chín theo mùa, giá lên xuống, làm sẵn rất dễ hỏng.",
-      "highlight": "theo mùa",
+      "text": "Tới nơi, cô dâu mở hộp: vẫn còn lạnh, vẫn còn nguyên dáng từng chiếc.",
+      "highlight": "vẫn còn nguyên dáng",
       "kind": "body"
     },
     {
-      "text": "Mẹo lấy kem: cấp đông bốn tiếng, hạ ngăn mát mười phút, múc ra không dăm đá.",
-      "highlight": "không dăm đá",
+      "text": "Bài học: khách đặt tiệc không mua bánh, họ mua sự yên tâm.",
+      "highlight": "sự yên tâm",
       "kind": "body"
     },
     {
-      "text": "Cuối tuần Tiệm nhà tiểu tiểu làm kem bơ sáp, nhắn đặt trước để có phần đúng mùa.",
+      "text": "Đặt tiệc hay quà biếu, nhắn Tiệm nhà tiểu tiểu để tiệm lo đường đi cho bánh.",
       "highlight": "Tiệm nhà tiểu tiểu",
       "kind": "cta"
     }
